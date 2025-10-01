@@ -1,9 +1,8 @@
 <h2 align="left">About me</h2>
 
 <p align="left">
-🎓 Actuellement étudiant en <strong>Génie Logiciel</strong>, je me spécialise dans le développement <strong>web</strong> et <strong>mobile</strong>.  
-Mon objectif est de mettre en pratique mes compétences techniques à travers des projets concrets et de contribuer à la création de solutions innovantes et performantes.  
-Je suis particulièrement intéressé par les technologies modernes et les architectures logicielles propres, afin de développer des applications fiables et évolutives.
+🎓 Software Engineering student specializing in <strong>Web</strong> and <strong>Mobile Development</strong>.  
+Passionate about building innovative and scalable applications while continuously improving my skills in modern technologies.
 </p>
 
 ---
@@ -77,6 +76,7 @@ Je suis particulièrement intéressé par les technologies modernes et les archi
 📍 Nabeul, Tunisia<br>
 📞 <a href="tel:+21652134695">+216 52 134 695</a><br>
 ✉️ <a href="mailto:aouinti.firas@esprit.tn">aouinti.firas@esprit.tn</a><br>
-🔗 (LinkedIn ou Portfolio à ajouter si disponible)
+🔗 (LinkedIn or Portfolio to be added soon)
 </p>
+
 
